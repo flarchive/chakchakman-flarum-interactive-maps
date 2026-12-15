@@ -1,0 +1,39 @@
+
+{
+  "name": "chakchakman/flarum-interactive-maps",
+  "description": "Interactive RPG maps for Flarum 2 discussions with synchronized tokens, move approval, fog of war, drawing tools and per-post game sessions",
+  "keywords": ["flarum", "flarum-extension", "tabletop", "rpg", "maps", "fog-of-war"],
+  "type": "flarum-extension",
+  "license": "MIT",
+  "homepage": "https://github.com/Chakchakman/flarum-interactive-maps",
+  "authors": [
+    {
+      "name": "Chakchakman",
+      "email": "awesome.grayman@gmail.com",
+      "homepage": "https://github.com/Chakchakman",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/Chakchakman/flarum-interactive-maps/issues"
+  },
+  "require": {
+    "flarum/core": "^2.0",
+    "intervention/image": "^3.11"
+  },
+  "autoload": {
+    "psr-4": {
+      "ChakChakman\\InteractiveMaps\\": "src/"
+    }
+  },
+  "extra": {
+    "flarum-extension": {
+      "title": "Interactive Maps",
+      "icon": {
+        "name": "fas fa-map-marked-alt",
+        "backgroundColor": "#36465d",
+        "color": "#ffffff"
+      }
+    }
+  }
+}
